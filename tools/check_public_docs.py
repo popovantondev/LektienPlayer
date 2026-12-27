@@ -102,8 +102,6 @@ def profile_readme(d,l):
     previews=[
         ('VirtualPianoArranger',illustration_caption,'assets/surface-laptop'+({'ru':'','de':'-de','en':'-en'}[l])+'-v1.png'),
         ('PeakMP3',demo_caption,f'assets/site/peakmp3-{l}.webp'),
-        ('AppB',demo_caption,f'assets/screenshots/{l}-control-dark.png'),
-        ('AppD',t['lc_caption'],f'docs/screenshots/app-{l}.png'),
         ('LectureMerge',demo_caption,f'docs/{l}/screenshots/main.png')]
     for repo,cap,img in previews:
         p=next(p for p in d['projects'] if p['repo']==repo)
