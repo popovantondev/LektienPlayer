@@ -104,12 +104,11 @@ def profile_readme(d,l):
         ('PeakMP3',demo_caption,f'assets/site/peakmp3-{l}.webp'),
         ('AppB',demo_caption,f'assets/screenshots/{l}-control-dark.png'),
         ('AppD',t['lc_caption'],f'docs/screenshots/app-{l}.png'),
-        ('LectureMerge',demo_caption,f'docs/{l}/screenshots/main.png'),
-        ('AppH',demo_caption,f'docs/assets/screenshots/popup-{l}.png')]
+        ('LectureMerge',demo_caption,f'docs/{l}/screenshots/main.png')]
     for repo,cap,img in previews:
         p=next(p for p in d['projects'] if p['repo']==repo)
         out += [f'<details>\n<summary>{p["name"]}</summary>\n\n![{p["name"]}](https://raw.githubusercontent.com/popovantondev/{repo}/main/{img})\n\n*{cap}*\n\n</details>','']
-    out += [f'## {copy["help"]}','',copy['help_text'],'',copy['support'],'',f'### {copy["tech"]}','','Rust / egui / SQLite · Swift · Python · [JavaScript — AppH](https://github.com/popovantondev/AppH) · C# / .NET · SwiftUI · PySide6 / Qt · WPF','',t['notice'],'']
+    out += [f'## {copy["help"]}','',copy['help_text'],'',copy['support'],'',f'### {copy["tech"]}','','Rust / egui / SQLite · Swift · Python · JavaScript · C# / .NET · SwiftUI · PySide6 / Qt · WPF','',t['notice'],'']
     return '\n'.join(out)
 def catalog(d,l):
     sys.path.insert(0,str(ROOT/'tools'))
